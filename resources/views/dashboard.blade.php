@@ -156,11 +156,11 @@
         <header class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
             <div class="flex items-center gap-3">
                 <div class="w-11 h-11 rounded-full bg-gradient-to-tr from-pink-300 to-purple-300 flex items-center justify-center text-white font-bold text-lg shadow-sm">
-                    KA
+                    KY
                 </div>
                 <div>
                     <h2 class="text-lg font-bold text-slate-900 flex items-center gap-1.5">
-                        Halo, Kayla <span class="text-xl">👋</span>
+                        Halo, Keysya <span class="text-xl">👋</span>
                     </h2>
                     <p class="text-xs text-slate-400">Selamat datang di SI-LAB!</p>
                 </div>
@@ -180,7 +180,7 @@
                     <div class="w-7 h-7 rounded-full bg-purple-600 text-white flex items-center justify-center text-xs font-semibold">
                         K
                     </div>
-                    <span class="text-xs font-semibold text-slate-700">Kayla Artalita</span>
+                    <span class="text-xs font-semibold text-slate-700">Keysya Amanda</span>
                     <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
                     </svg>
@@ -619,7 +619,7 @@
             <div class="grid grid-cols-2 gap-3">
                 <div>
                     <label class="block text-xs font-bold text-slate-700 mb-1">Nama Peminjam</label>
-                    <input type="text" name="borrower_name" value="Kayla Artalita" required class="w-full text-xs rounded-xl border border-slate-200 px-3 py-2 focus:border-purple-500 focus:outline-none">
+                    <input type="text" name="borrower_name" value="Keysya Amanda" required class="w-full text-xs rounded-xl border border-slate-200 px-3 py-2 focus:border-purple-500 focus:outline-none">
                 </div>
                 <div>
                     <label class="block text-xs font-bold text-slate-700 mb-1">Kelas / Unit</label>
